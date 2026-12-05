@@ -15,6 +15,7 @@ Un fichier fourni par Antonino ne va jamais dans `livrables/`. Un fichier produi
 - **`Saas-application-mobile/`** : applications web et mobiles (SaaS, apps avec frontend/backend)
 - **`Applications/`** : outils et scripts (CLI, utilitaires, intégrations)
 - **`Automatisation/`** : agents IA et automatisations qui tournent seuls (veille, alertes, tâches planifiées)
+- **`Photos-divers/`** : images retouchées à la demande (détourages, recadrages), hors projet
 
 Chaque sous-dossier a son propre README qui précise ce qui y va.
 
